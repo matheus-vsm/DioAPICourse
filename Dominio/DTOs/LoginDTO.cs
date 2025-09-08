@@ -3,10 +3,11 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace DioAPICourse.Dominio.Entitdades.Servicos.DTOs
+namespace DioAPICourse.DTOs
 {
     public class LoginDTO
     {
-        
+    public string Email { get; set; } = default!;
+    public string Senha { get; set; } = default!;
     }
 }
