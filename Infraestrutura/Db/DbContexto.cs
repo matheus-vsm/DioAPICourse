@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
 using System.Linq;
 using System.Threading.Tasks;
 using DioAPICourse.Dominio.Entitdades;
@@ -31,6 +32,19 @@ namespace DioAPICourse.Infraestrutura.Db
                     );
                 }
             }
+        }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            modelBuilder.Entity<Administrador>().HasData(
+                new Administrador
+                {
+                    Id = 1,
+                    Email = "adm@teste.com",
+                    Senha = "123456",
+                    Perfil = "Adm"
+                }
+            );
         }
     }
 }

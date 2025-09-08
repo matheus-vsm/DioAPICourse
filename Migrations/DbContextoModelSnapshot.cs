@@ -47,6 +47,15 @@ namespace DioAPICourse.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Administradores");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Email = "adm@teste.com",
+                            Perfil = "Adm",
+                            Senha = "123456"
+                        });
                 });
 #pragma warning restore 612, 618
         }
